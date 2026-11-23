@@ -2,6 +2,8 @@
 <mat-dialog-content>
   <p>Stai per prenotarti per questo slot:</p>
   <p>{{ opening.date }} dalle {{ opening.from }} alle {{ opening.to }}</p>
+  <p>Ti ricordiamo che la prima ora è riservata ai giovani</p>
+  <br />
   <p>Vuoi prenotare anche per il tuo socio di arrampicata?</p>
   <mat-radio-group [(ngModel)]="reservePartner">
     <mat-radio-button labelPosition="before" tabindex="-1" [value]="true"> Si </mat-radio-button>
