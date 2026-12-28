@@ -1,7 +1,7 @@
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 import { NativeDateAdapter } from '@angular/material/core';
 
-@Injectable()
+@Service()
 export class IsoDateAdapter extends NativeDateAdapter {
   override format(date: Date, displayFormat: any): string {
     if (displayFormat === 'input') {

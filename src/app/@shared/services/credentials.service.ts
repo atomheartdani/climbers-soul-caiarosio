@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 import { Credentials } from '../models/credentials.model';
 
 const credentialsKey = 'climbers-soul-caiarosio-credentials';
@@ -7,9 +7,7 @@ const credentialsKey = 'climbers-soul-caiarosio-credentials';
  * Provides storage for authentication credentials.
  * The Credentials interface should be replaced with proper implementation.
  */
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class CredentialsService {
   private _credentials: Credentials | null = null;
 

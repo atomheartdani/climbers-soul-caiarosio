@@ -1,5 +1,5 @@
 import { HttpEvent, HttpHandler, HttpInterceptor, HttpRequest } from '@angular/common/http';
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 import { environment } from '@env/environment';
 import { Observable } from 'rxjs';
 import { catchError } from 'rxjs/operators';
@@ -7,9 +7,7 @@ import { catchError } from 'rxjs/operators';
 /**
  * Adds a default error handler to all requests.
  */
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class ErrorHandlerInterceptor implements HttpInterceptor {
   intercept(request: HttpRequest<any>, next: HttpHandler): Observable<HttpEvent<any>> {
     return next.handle(request).pipe(catchError((error) => this.errorHandler(error)));

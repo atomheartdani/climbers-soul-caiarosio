@@ -1,14 +1,12 @@
 import { HttpEvent, HttpHandler, HttpInterceptor, HttpRequest } from '@angular/common/http';
-import { Injectable, inject } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { Observable } from 'rxjs';
 import { CredentialsService } from '../services/credentials.service';
 
 /**
  * Add authentication header to all request
  */
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class AuthHeaderInterceptor implements HttpInterceptor {
   private credentialService = inject(CredentialsService);
 

@@ -1,7 +1,7 @@
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 import { MatPaginatorIntl } from '@angular/material/paginator';
 
-@Injectable()
+@Service()
 export class MatPaginatorIntlIta extends MatPaginatorIntl {
   override itemsPerPageLabel: string = 'Elementi per pagina';
   override firstPageLabel: string = 'Prima pagina';

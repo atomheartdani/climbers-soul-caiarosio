@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+import { Service } from '@angular/core';
 import { ActivatedRouteSnapshot, DetachedRouteHandle, RouteReuseStrategy } from '@angular/router';
 
 /**
@@ -6,7 +6,7 @@ import { ActivatedRouteSnapshot, DetachedRouteHandle, RouteReuseStrategy } from 
  * Used as a workaround for https://github.com/angular/angular/issues/18374
  * To reuse a given route, add `data: { reuse: true }` to the route definition.
  */
-@Injectable()
+@Service()
 export class RouteReusableStrategy extends RouteReuseStrategy {
   public shouldDetach(route: ActivatedRouteSnapshot): boolean {
     return false;

@@ -1,11 +1,9 @@
 import { HttpClient } from '@angular/common/http';
-import { Injectable, inject } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { Observable } from 'rxjs';
 import { Rule } from '../models/rule.model';
 
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class RuleService {
   private httpClient = inject(HttpClient);
 

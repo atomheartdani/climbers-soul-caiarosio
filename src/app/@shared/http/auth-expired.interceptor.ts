@@ -1,5 +1,5 @@
 import { HttpErrorResponse, HttpEvent, HttpHandler, HttpInterceptor, HttpRequest } from '@angular/common/http';
-import { Injectable, inject } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { MatDialog } from '@angular/material/dialog';
 import { MatSnackBar } from '@angular/material/snack-bar';
 import { Router } from '@angular/router';
@@ -8,9 +8,7 @@ import { EMPTY, Observable, catchError, throwError } from 'rxjs';
 /**
  * Catches 401 responses and redirects to login page
  */
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class AuthExpiredInterceptor implements HttpInterceptor {
   private dialog = inject(MatDialog);
   private router = inject(Router);

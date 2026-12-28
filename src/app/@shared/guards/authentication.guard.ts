@@ -1,10 +1,8 @@
-import { Injectable, inject } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { ActivatedRouteSnapshot, CanActivate, Router, RouterStateSnapshot } from '@angular/router';
 import { CredentialsService } from '@app/@shared/services/credentials.service';
 
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class AuthenticationGuard implements CanActivate {
   private router = inject(Router);
   private credentialsService = inject(CredentialsService);

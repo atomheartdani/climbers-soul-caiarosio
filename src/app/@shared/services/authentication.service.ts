@@ -1,4 +1,4 @@
-import { inject, Injectable } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { UserService } from '@app/@shared/services/user.service';
 import { JwtHelperService } from '@auth0/angular-jwt';
 import { map, Observable, of } from 'rxjs';
@@ -15,9 +15,7 @@ export interface LoginContext {
  * Provides a base for authentication workflow.
  * The login/logout methods should be replaced with proper implementation.
  */
-@Injectable({
-  providedIn: 'root',
-})
+@Service()
 export class AuthenticationService {
   private credentialsService = inject(CredentialsService);
   private userService = inject(UserService);
